@@ -330,7 +330,7 @@ export async function runUninstallCommand(): Promise<void> {
       return uninstallOpenClawPlugin();
     }},
     { label: 'Codex CLI', fn: async () => {
-      const { uninstallCodexCli } = await import('../../services/integrations/CodexCliInstaller.js');
+      const { uninstallCodexCli } = await import('../../services/integrations/CodexCliHooksInstaller.js');
       return uninstallCodexCli();
     }},
   ];

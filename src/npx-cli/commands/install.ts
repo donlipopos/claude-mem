@@ -204,12 +204,12 @@ async function setupIDEs(selectedIDEs: string[]): Promise<string[]> {
       }
 
       case 'codex-cli': {
-        const { installCodexCli } = await import('../../services/integrations/CodexCliInstaller.js');
+        const { installCodexCli } = await import('../../services/integrations/CodexCliHooksInstaller.js');
         const codexResult = await installCodexCli();
         if (codexResult === 0) {
-          log.success('Codex CLI: transcript watching configured.');
+          log.success('Codex CLI: hooks installed.');
         } else {
-          log.error('Codex CLI: integration setup failed.');
+          log.error('Codex CLI: hook installation failed.');
           failedIDEs.push(ideId);
         }
         break;

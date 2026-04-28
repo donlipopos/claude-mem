@@ -115,7 +115,7 @@ export function detectInstalledIDEs(): IDEInfo[] {
       label: 'Codex CLI',
       detected: existsSync(join(home, '.codex')),
       supported: true,
-      hint: 'transcript-based integration',
+      hint: 'hooks-based integration',
     },
     {
       id: 'cursor',
